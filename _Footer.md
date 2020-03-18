@@ -16,5 +16,6 @@ The suggested process contains the following main activities:
 1. Arrange the second interview and the selection of candidates.
 1. Negotiation and agreement.  
 
+![As Is Process ](https://1drv.ms/u/s!AoEFV7cd_hqKq3Q7LgXQOB0ulDEw)
 
 ## To Be Process 
