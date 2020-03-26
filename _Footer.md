@@ -1,4 +1,4 @@
-# The as-is of Employee recruitment process in X company
+# The as-is of Employee recruitment process from DBM
 
 ## Introduction 
 The recruitment process is embedded in different Perspectives and layers of the strategic decision map, taking the _**_Balanced scorecard approach_**_ this process does not only affects the **_Organisational capacity_** and **_Internal Processes_** perspective directly but extends to the upper perspectives **_Customers and Stakeholders_** and **_Finacial_** perspective. Therefore, designing an effective and efficient process is a strategic decision that needs to be studied carefully. This project is concerned with enhancing the traditional recruitment process by digitizing the decision-making rules in the aim of achieving a better selection of candidates in a shorter time. It is also important to remember that the aim of this digitization is not to replace human resources but to support their tasks.  
