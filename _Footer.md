@@ -12,10 +12,9 @@ At this stage, some general assumptions are made in order to design a traditiona
 The suggested process contains the following main activities:
 1. Designing and publishing Job advertisement.
 1. Review applications and the selection of first candidates list.
-1. Arrange interviews and the selection of a shortlist.
-1. Arrange the second interview and the selection of candidates.
-1. Negotiation and agreement.  
+1. Evaluation of candidates list and the selection of a shortlist.
+1. Selection of one candidate and contract negotiation.
 
-![As Is Process ](https://1drv.ms/u/s!AoEFV7cd_hqKq3Q7LgXQOB0ulDEw)
+
 
 ## To Be Process 
