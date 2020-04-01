@@ -7,7 +7,7 @@ The recruitment process is embedded in different Perspectives and layers of the 
 ***
 
 ## As-Is Process 
-At this stage, some general assumptions are made in order to design a traditional recruitment process at X company, the assumptions are concerning the level of technology that is applied in the As-Is process, and the steps that the process is designed as it might vary from an organization to another. on the other hand the process is meant to be simplified and narrowed down into two main swimlanes inside the organisation in order to be able to focus on the activities that should be enhanced, this has been done without affecting the flow of the process. 
+At this stage, some general assumptions are made in order to design a traditional recruitment process at DBM, the assumptions are concerning the level of technology that is applied in the As-Is process, and the steps that the process is designed as it might vary from an organization to another. on the other hand the process is meant to be simplified and narrowed down into two main swimlanes inside the organisation in order to be able to focus on the activities that should be enhanced, this has been done without affecting the flow of the process. 
 
 The suggested process contains the following main activities:
 1. Designing and publishing Job advertisement.
