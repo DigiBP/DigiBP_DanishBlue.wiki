@@ -15,6 +15,6 @@ The suggested process contains the following main activities:
 1. Evaluation of candidates list and the selection of a shortlist.
 1. Selection of one candidate and contract negotiation.
 
-![](https://drive.google.com/drive/my-drive)
+![](https://drive.google.com/file/d/1J3BbNyLB83d8qdK59O4DMkuygQm0m3Lb/view?usp=sharing)
 
 ## To Be Process 
