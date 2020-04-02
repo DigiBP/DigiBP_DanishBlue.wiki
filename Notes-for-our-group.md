@@ -8,7 +8,7 @@
 * Chatbot for collecting the documents and information of the candidate
 * Implementin Conversational AI
 * Calender invite tool directly out of Camunda
-* Sending E-Mails (eg apology letter) directly out of Camunda
+* Sending E-Mails (eg apology letter) directly out of Camunda (check Areuse [https://github.com/DigiBP/DigiBP-AREUSE](https://github.com/DigiBP/DigiBP-AREUSE)
 
 **Examples of recruitement process from archived group project**
 **Good examples**
