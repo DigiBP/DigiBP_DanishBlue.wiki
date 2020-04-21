@@ -7,5 +7,7 @@ About the project, the context and the project
 The current process and the steps that require optimization
 ###  [3. To BE](https://github.com/DigiBP/DigiBP_DanishBlue/wiki/3.-To-BE)
 The future state of the process and the digitalizations implemented to optimize
-###  [4. Conclusion](https://github.com/DigiBP/DigiBP_DanishBlue/wiki/4.-Conclusion)
+###  [4. Publish Job Ad](https://github.com/DigiBP/DigiBP_DanishBlue/wiki/4.-Publish-Job-Ad)
+Automating process to publish the job
+###  [5. Conclusion](https://github.com/DigiBP/DigiBP_DanishBlue/wiki/5.-Conclusion)
 Wrap-up and closing
