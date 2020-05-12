@@ -1,5 +1,3 @@
-![Danish Blue Management](https://github.com/DigiBP/DigiBP_DanishBlue/blob/master/src/main/wiki/images/DanishBlueManagement_Logo.png)
-
 Welcome to the DigiBP_DanishBlue wiki! In the following, the optimization of the recruiting proces of the invented company DBM is demonstrated by the help of a use case. This undertaking was developed as part of the module "Digitalization of the Business Processes", a module of the Business Information Systems program at the University of Applied Sciences Northwestern Switzerland (FHNW). 
 
 Table of contents:
